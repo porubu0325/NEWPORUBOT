@@ -1,0 +1,9 @@
+# 含めないもの
+photos/
+notes/notes.txt
+notes/yt.txt
+notes/ytm.txt
+notes/sample.txt
+config.json
+notes.txt
+.memo
